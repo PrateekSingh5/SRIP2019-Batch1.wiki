@@ -1,4 +1,5 @@
 Weekly Report for Remote Internship - Week 1
+
 **Student Name**: Prateek Singh
 
 **Mentor Name** : Paryul Jain , Balamma
@@ -10,6 +11,7 @@ Weekly Report for Remote Internship - Week 1
 ***
 
 **Activities :**
+
 1.Downloaded and installed the simulation environment successfully.
 
 2.Learnt the basics of computer graphics which were required as pre-requisites of the experiment (Scaling, Rotation , 
