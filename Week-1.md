@@ -4,14 +4,17 @@ Weekly Report for Remote Internship - Week 1
 **Mentor Name** : Paryul Jain , Balamma
 
 Week of Internship : 1
+
 Starting date : 16th May
 
 ***
 
 Activities :
 **1.** Downloaded and installed the simulation environment successfully.
+
 **2.** Learnt the basics of computer graphics which were required as pre-requisites of the experiment (Scaling, Rotation , 
        Translation on triangles).
+
 **3. **  Initialized a Javascript file with basic functionality.
 
 
