@@ -1,4 +1,4 @@
-Weekly Report for Remote Internship - Week 2
+Weekly Report for Remote Internship - Week 3
 
 Student Name: Prateek Singh
 
